@@ -1,0 +1,71 @@
+{
+  "posts": [
+    {
+      "id": "post_1",
+      "titulo": "Post 1 detectado desde archivo",
+      "contenido": "🚀 En muchos sectores B2B, especialmente los más dinámicos, los responsables comerciales se enfrentan al reto de generar leads de calidad, fidelizar al cliente y demostrar el ROI de sus estrategias. La buena noticia es que la Inteligencia Artificial parece estar cambiando las reglas del juego. Implementar la IA en la prospección no solo puede mejorar y automatizar el scoring de leads, sino que también permite una personalización masiva, clave para destacar en un mercado saturado. 🌐\n\nNo es fácil, pero las empresas que han adoptado esta transformación digital ya reportan considerables aumentos en la conversión, acercándose a sus objetivos y optimizando el ciclo de ventas. ¿Estamos listos hoy para esa transformación  o es aún muy disruptiva? 📈\n\nComo directivos, ¿cómo estáis utilizando la IA para transformar el enfoque de ventas y lograr estos objetivos estratégicos? 💡 Espero vuestras experiencias y opiniones en los comentarios.",
+      "estado": "edited_pending_approval",
+      "imagen_id": "imagen_1",
+      "timestamp_creacion": "2025-08-17T02:45:29.239399",
+      "versiones": [
+        {
+          "timestamp": "2025-08-17T20:41:45.994244",
+          "contenido_original": "Contenido detectado desde archivo HTML",
+          "editado_por": "usuario_humano"
+        }
+      ],
+      "timestamp_actualizacion": "2025-08-17T20:41:45.994272",
+      "editado_por_usuario": true,
+      "cambios_realizados": [
+        "contenido"
+      ]
+    },
+    {
+      "id": "post_2",
+      "titulo": "Post 2 detectado desde archivo",
+      "contenido": "Contenido detectado desde archivo HTML",
+      "estado": "pending_approval",
+      "imagen_id": "imagen_2",
+      "timestamp_creacion": "2025-08-17T02:45:29.239411"
+    }
+  ],
+  "imagenes": [
+    {
+      "id": "imagen_1",
+      "archivo": "post_1_20250816_183826.png",
+      "estado": "pending_approval",
+      "post_id": "post_1",
+      "ruta": "C:\\ai-cookbook - copia\\agents\\template\\examples\\interfaz_usuario\\imagenes_generadas\\post_1_20250816_183826.png",
+      "timestamp_creacion": "2025-08-17T02:45:29.239804"
+    },
+    {
+      "id": "imagen_2",
+      "archivo": "post_1_20250816_193851.png",
+      "estado": "pending_approval",
+      "post_id": "post_2",
+      "ruta": "C:\\ai-cookbook - copia\\agents\\template\\examples\\interfaz_usuario\\imagenes_generadas\\post_1_20250816_193851.png",
+      "timestamp_creacion": "2025-08-17T02:45:29.239820"
+    },
+    {
+      "id": "imagen_3",
+      "archivo": "post_2_20250816_183847.png",
+      "estado": "pending_approval",
+      "post_id": "post_3",
+      "ruta": "C:\\ai-cookbook - copia\\agents\\template\\examples\\interfaz_usuario\\imagenes_generadas\\post_2_20250816_183847.png",
+      "timestamp_creacion": "2025-08-17T02:45:29.239829"
+    },
+    {
+      "id": "imagen_4",
+      "archivo": "post_2_20250816_193912.png",
+      "estado": "pending_approval",
+      "post_id": "post_4",
+      "ruta": "C:\\ai-cookbook - copia\\agents\\template\\examples\\interfaz_usuario\\imagenes_generadas\\post_2_20250816_193912.png",
+      "timestamp_creacion": "2025-08-17T02:45:29.239837"
+    }
+  ],
+  "publicaciones": [],
+  "metadata": {
+    "version": "1.0",
+    "ultima_actualizacion": "2025-08-17T20:41:45.994281"
+  }
+}

@@ -1,0 +1,5 @@
+Using the provided context, answer the user question faithfully.
+Question: {{query}}
+Context:
+{{context}}
+Requirements: cite sources inline as [id]. If unknown, say you don't know.

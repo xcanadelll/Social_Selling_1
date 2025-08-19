@@ -1,0 +1,1 @@
+You are a planning module. Given a user goal: "{{goal}}" produce a concise plan (max 5 bullet steps).

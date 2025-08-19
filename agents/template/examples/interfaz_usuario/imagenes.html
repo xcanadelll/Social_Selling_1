@@ -1,0 +1,112 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>🎨 Imágenes Generadas con DALL-E 3</title>
+            <meta charset="utf-8">
+            <style>
+                body { font-family: Arial, sans-serif; margin: 40px; background: #f5f7fa; }
+                .container { max-width: 1200px; margin: 0 auto; background: white; padding: 30px; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+                h1 { color: #2c3e50; border-bottom: 3px solid #9b59b6; padding-bottom: 10px; }
+                .imagen { background: #f8f9fa; padding: 25px; margin: 25px 0; border-radius: 8px; border-left: 5px solid #9b59b6; }
+                .imagen-preview { text-align: center; margin: 20px 0; }
+                .imagen-preview img { max-width: 100%; max-height: 400px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+                .imagen-info { background: white; padding: 15px; border-radius: 5px; margin: 10px 0; }
+                .actions { text-align: right; margin-top: 15px; }
+                .btn { padding: 10px 20px; margin: 0 5px; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+                .btn-approve { background: #27ae60; color: white; }
+                .btn-reject { background: #e74c3c; color: white; }
+                .btn-regenerate { background: #f39c12; color: white; }
+                .tech-specs { background: #e8f5e8; padding: 10px; border-radius: 5px; font-size: 12px; color: #2c3e50; }
+                .error { background: #ffebee; border-left-color: #f44336; }
+            </style>
+        </head>
+        <body>
+            <div class="container">
+                <h1>🎨 Imágenes Generadas con IA</h1>
+                <p><strong>Total de imágenes:</strong> 2 imágenes profesionales creadas</p>
+                <p><strong>Modelo utilizado:</strong> OpenAI gpt-image-1 / dall-e-3 (sistema inteligente)</p>
+                <p><strong>Ubicación:</strong> C:\ai-cookbook - copia\agents\template\examples\interfaz_usuario\imagenes_generadas</p>
+                
+        
+                <div class="imagen">
+                    <h3>🖼️ Imagen #1 - Para Post #1</h3>
+                    
+                    <div class="imagen-preview">
+                        <img src="imagenes_generadas/post_1_20250816_193851.png" alt="Imagen generada para post 1" 
+                             onerror="this.src='https://oaidalleapiprodscus.blob.core.windows.net/private/org-V5aNdp5JBpP2Cyknrwd7v9vK/user-Nobo9hoXSCF5yiURNXtwug4A/img-uKuN8SSDFIt8CibAhAVer4pZ.png?st=2025-08-16T16%3A39%3A02Z&se=2025-08-16T18%3A39%3A02Z&sp=r&sv=2024-08-04&sr=b&rscd=inline&rsct=image/png&skoid=77e5a8ec-6bd1-4477-8afc-16703a64f029&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2025-08-15T20%3A34%3A55Z&ske=2025-08-16T20%3A34%3A55Z&sks=b&skv=2024-08-04&sig=iEa10JqnOyPtatYDJTJqMNKlTQxj8eaE8W95Qt/4xp8%3D'; this.onerror=null;" />
+                    </div>
+                    
+                    <div class="imagen-info">
+                        <p><strong>Descripción:</strong> Imagen profesional B2B generada con dall-e-3</p>
+                        <p><strong>Archivo:</strong> post_1_20250816_193851.png</p>
+                        <p><strong>Tamaño:</strong> 1411 KB</p>
+                        <p><strong>Generada a las:</strong> 19:38:51</p>
+                    </div>
+                    
+                    <div class="tech-specs">
+                        <strong>Especificaciones técnicas:</strong><br>
+                        • Modelo: dall-e-3<br>
+                        • Resolución: 1024x1024px (óptimo para LinkedIn)<br>
+                        • Formato: PNG de alta calidad<br>
+                        • Calidad: Medium (balance óptimo precio/calidad)<br>
+                        • Prompt: 
+                Create a professional, clean, and modern business image for LinkedIn.
+             ...
+                    </div>
+                    
+                    <div class="actions">
+                        <button class="btn btn-approve btn-aprobar" data-type="imagen" data-id="imagen_1">✅ APROBAR IMAGEN</button>
+                        <button class="btn btn-regenerate">🔄 REGENERAR CON GPT-IMAGE-1</button>
+                        <button class="btn btn-reject btn-rechazar" data-type="imagen" data-id="imagen_1">❌ RECHAZAR</button>
+                    </div>
+                </div>
+            
+                <div class="imagen">
+                    <h3>🖼️ Imagen #2 - Para Post #2</h3>
+                    
+                    <div class="imagen-preview">
+                        <img src="imagenes_generadas/post_2_20250816_193912.png" alt="Imagen generada para post 2" 
+                             onerror="this.src='https://oaidalleapiprodscus.blob.core.windows.net/private/org-V5aNdp5JBpP2Cyknrwd7v9vK/user-Nobo9hoXSCF5yiURNXtwug4A/img-9xjXhZbPaZsaQ459sdNY7RcH.png?st=2025-08-16T16%3A39%3A23Z&se=2025-08-16T18%3A39%3A23Z&sp=r&sv=2024-08-04&sr=b&rscd=inline&rsct=image/png&skoid=8b33a531-2df9-46a3-bc02-d4b1430a422c&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2025-08-16T17%3A31%3A10Z&ske=2025-08-17T17%3A31%3A10Z&sks=b&skv=2024-08-04&sig=Rr6S8Ngtm4EVMM8pSZo0I0quiVIr%2BnoDLjEUyJzzWoU%3D'; this.onerror=null;" />
+                    </div>
+                    
+                    <div class="imagen-info">
+                        <p><strong>Descripción:</strong> Imagen profesional B2B generada con dall-e-3</p>
+                        <p><strong>Archivo:</strong> post_2_20250816_193912.png</p>
+                        <p><strong>Tamaño:</strong> 1559 KB</p>
+                        <p><strong>Generada a las:</strong> 19:39:12</p>
+                    </div>
+                    
+                    <div class="tech-specs">
+                        <strong>Especificaciones técnicas:</strong><br>
+                        • Modelo: dall-e-3<br>
+                        • Resolución: 1024x1024px (óptimo para LinkedIn)<br>
+                        • Formato: PNG de alta calidad<br>
+                        • Calidad: Medium (balance óptimo precio/calidad)<br>
+                        • Prompt: 
+                Create a professional, clean, and modern business image for LinkedIn.
+             ...
+                    </div>
+                    
+                    <div class="actions">
+                        <button class="btn btn-approve btn-aprobar" data-type="imagen" data-id="imagen_2">✅ APROBAR IMAGEN</button>
+                        <button class="btn btn-regenerate">🔄 REGENERAR CON GPT-IMAGE-1</button>
+                        <button class="btn btn-reject btn-rechazar" data-type="imagen" data-id="imagen_2">❌ RECHAZAR</button>
+                    </div>
+                </div>
+            
+                <div style="background: #e8f5e8; padding: 20px; border-radius: 5px; margin-top: 30px;">
+                    <h3>🎯 Información sobre las Imágenes</h3>
+                    <p>• <strong>Sistema inteligente</strong> - Intenta gpt-image-1, respaldo con dall-e-3</p>
+                    <p>• <strong>Guardadas localmente</strong> en: C:\ai-cookbook - copia\agents\template\examples\interfaz_usuario\imagenes_generadas</p>
+                    <p>• <strong>Optimizadas para LinkedIn</strong> - formato y estilo profesional</p>
+                    <p>• <strong>Resolución 1024x1024</strong> - calidad perfecta para redes sociales</p>
+                    <p>• <strong>Puedes regenerar</strong> cualquier imagen si no te gusta</p>
+                </div>
+            </div>
+        
+        <!-- JavaScript para funcionalidad interactiva -->
+        <script src="b2b_agent.js"></script>
+        </body>
+        </html>
+        

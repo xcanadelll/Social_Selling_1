@@ -1,0 +1,20 @@
+{
+  "client_id": "775e2wobi3zwpc",
+  "client_secret": "WPL_AP1.fr87osYYetg0ruL0.JU95QA==",
+  "access_token": "AQUe2CUkbj6THUNeuZJhcdY5jpolFeUB5g5B-yGBBazTgNs48_WqfFYvvC7quY71PwJPczIk0Co_nLAMOwuLhkv3c39esWuRC2B8AmQ17RYeLwlHunCGd4SLo8KmaXOqx_GeCcVbD5DaJar4ciSoyM_eeL8KdA4G5eCdixQzzdAv5H-HZBK1h3tFxP6zyvpEjGybQ09bjEInU_Ansd-4_b4TEVdveLC84G3iDSAPeQV1LSaxmWl962PTHQkVZaquZo5b88ycXbROMzp8WFtjFCrUnR80FdX7nTxusFi5Ov9qNPh4JFCrBNLqNHmIEG7v8WukcfOljBHqAKyiQec1adCd5FgSfw",
+  "person_id": "niZ3osoyha",
+  "status": "✅ CREDENCIALES CONFIGURADAS",
+  "configured_date": "2025-08-17",
+  "notes": "Credenciales extraídas del archivo .env y configuradas automáticamente"
+}id": "YOUR_LINKEDIN_CLIENT_ID",
+  "client_secret": "YOUR_LINKEDIN_CLIENT_SECRET",
+  "access_token": "YOUR_LINKEDIN_ACCESS_TOKEN",
+  "person_id": "",
+  "instructions": {
+    "1": "Obt\u00e9n tus credenciales en https://developer.linkedin.com/",
+    "2": "Crea una nueva aplicaci\u00f3n LinkedIn",
+    "3": "Configura los permisos: w_member_social, r_liteprofile",
+    "4": "Obt\u00e9n el access_token usando OAuth 2.0",
+    "5": "Actualiza este archivo con tus credenciales reales"
+  }
+}

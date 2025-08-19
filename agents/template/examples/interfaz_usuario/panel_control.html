@@ -1,0 +1,226 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>🎛️ Panel de Control - B2B Social Selling Agent</title>
+            <meta charset="utf-8">
+            <style>
+                body { 
+                    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+                    margin: 0; 
+                    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                    min-height: 100vh;
+                }
+                .header { 
+                    background: rgba(255,255,255,0.95); 
+                    padding: 20px; 
+                    text-align: center; 
+                    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+                }
+                .container { 
+                    max-width: 1200px; 
+                    margin: 0 auto; 
+                    padding: 30px;
+                }
+                .dashboard { 
+                    display: grid; 
+                    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); 
+                    gap: 25px; 
+                    margin-top: 30px;
+                }
+                .card { 
+                    background: white; 
+                    padding: 25px; 
+                    border-radius: 15px; 
+                    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+                    transition: transform 0.3s ease;
+                }
+                .card:hover { transform: translateY(-5px); }
+                .card h3 { 
+                    margin-top: 0; 
+                    color: #2c3e50; 
+                    border-bottom: 2px solid #3498db; 
+                    padding-bottom: 10px;
+                }
+                .stats { 
+                    display: flex; 
+                    justify-content: space-around; 
+                    text-align: center; 
+                    margin: 20px 0;
+                }
+                .stat { 
+                    background: #ecf0f1; 
+                    padding: 15px; 
+                    border-radius: 10px; 
+                    min-width: 80px;
+                }
+                .stat-number { 
+                    font-size: 24px; 
+                    font-weight: bold; 
+                    color: #2c3e50;
+                }
+                .stat-label { 
+                    font-size: 12px; 
+                    color: #7f8c8d; 
+                    margin-top: 5px;
+                }
+                .btn { 
+                    padding: 12px 25px; 
+                    border: none; 
+                    border-radius: 8px; 
+                    cursor: pointer; 
+                    font-weight: bold; 
+                    text-decoration: none; 
+                    display: inline-block; 
+                    margin: 10px 5px; 
+                    transition: all 0.3s ease;
+                }
+                .btn:hover { transform: scale(1.05); }
+                .btn-primary { background: #3498db; color: white; }
+                .btn-success { background: #27ae60; color: white; }
+                .btn-warning { background: #f39c12; color: white; }
+                .btn-danger { background: #e74c3c; color: white; }
+                .status-pending { color: #f39c12; font-weight: bold; }
+                .status-approved { color: #27ae60; font-weight: bold; }
+                .final-approval { 
+                    background: linear-gradient(135deg, #27ae60, #2ecc71); 
+                    color: white; 
+                    text-align: center; 
+                    padding: 30px; 
+                    border-radius: 15px; 
+                    margin-top: 30px;
+                    box-shadow: 0 8px 25px rgba(39, 174, 96, 0.3);
+                }
+                .timeline { 
+                    border-left: 3px solid #3498db; 
+                    padding-left: 20px; 
+                    margin: 20px 0;
+                }
+                .timeline-item { 
+                    margin-bottom: 20px; 
+                    position: relative;
+                }
+                .timeline-item::before { 
+                    content: '✅'; 
+                    position: absolute; 
+                    left: -30px; 
+                    background: white; 
+                    padding: 5px;
+                }
+            </style>
+        </head>
+        <body>
+            <div class="header">
+                <h1>🎛️ Panel de Control - B2B Social Selling Agent</h1>
+                <p>Gestión completa de tu estrategia de contenido en LinkedIn</p>
+                <p><strong>Buyer Persona:</strong> CMO de empresa SaaS B2B | <strong>Fecha:</strong> 16/08/2025 19:39</p>
+            </div>
+            
+            <div class="container">
+                <div class="dashboard">
+                    <!-- Card de Tendencias -->
+                    <div class="card">
+                        <h3>🔍 Investigación de Mercado</h3>
+                        <div class="stats">
+                            <div class="stat">
+                                <div class="stat-number">4</div>
+                                <div class="stat-label">Tendencias</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-number">4</div>
+                                <div class="stat-label">Fuentes</div>
+                            </div>
+                        </div>
+                        <p>Se han identificado las tendencias más relevantes para tu industria.</p>
+                        <div class="timeline">
+                            <div class="timeline-item">Investigación de mercado completada</div>
+                            <div class="timeline-item">Tendencias relevantes identificadas</div>
+                            <div class="timeline-item">Análisis de oportunidades realizado</div>
+                        </div>
+                        <a href="tendencias.html" class="btn btn-primary">👁️ VER TENDENCIAS</a>
+                    </div>
+                    
+                    <!-- Card de Posts -->
+                    <div class="card">
+                        <h3>✍️ Contenido Generado</h3>
+                        <div class="stats">
+                            <div class="stat">
+                                <div class="stat-number">2</div>
+                                <div class="stat-label">Posts</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-number">2</div>
+                                <div class="stat-label">Pendientes</div>
+                            </div>
+                        </div>
+                        <p><span class="status-pending">⏳ REQUIERE TU APROBACIÓN</span></p>
+                        <p>Posts profesionales generados basados en las tendencias encontradas.</p>
+                        <a href="posts_generados.html" class="btn btn-warning">📝 REVISAR POSTS</a>
+                    </div>
+                    
+                    <!-- Card de Imágenes -->
+                    <div class="card">
+                        <h3>🎨 Imágenes Profesionales</h3>
+                        <div class="stats">
+                            <div class="stat">
+                                <div class="stat-number">2</div>
+                                <div class="stat-label">Imágenes</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-number">DALL-E 3</div>
+                                <div class="stat-label">IA Usada</div>
+                            </div>
+                        </div>
+                        <p><span class="status-pending">⏳ REQUIERE TU APROBACIÓN</span></p>
+                        <p>Imágenes profesionales creadas automáticamente para cada post.</p>
+                        <a href="imagenes.html" class="btn btn-warning">🖼️ REVISAR IMÁGENES</a>
+                    </div>
+                    
+                    <!-- Card de Estadísticas -->
+                    <div class="card">
+                        <h3>📊 Estado del Proyecto</h3>
+                        <div class="timeline">
+                            <div class="timeline-item">✅ Investigación completada</div>
+                            <div class="timeline-item">✅ Posts generados</div>
+                            <div class="timeline-item">✅ Imágenes creadas</div>
+                            <div class="timeline-item">⏳ Esperando tu aprobación</div>
+                        </div>
+                        <p><strong>Próximo paso:</strong> Revisa y aprueba el contenido</p>
+                    </div>
+                </div>
+                
+                <!-- Aprobación Final -->
+                <div class="final-approval">
+                    <h2>🚀 Aprobación Final para Publicación</h2>
+                    <p>Una vez que hayas revisado y aprobado tanto los posts como las imágenes, podrás proceder con la publicación automática en LinkedIn.</p>
+                    
+                    <div style="margin: 30px 0;">
+                        <h4>Checklist antes de publicar:</h4>
+                        <p>☐ He revisado todas las tendencias encontradas</p>
+                        <p>☐ He aprobado los posts que quiero publicar</p>
+                        <p>☐ He aprobado las imágenes correspondientes</p>
+                        <p>☐ Confirmo que el contenido refleja mi marca personal/empresarial</p>
+                    </div>
+                    
+                    <button class="btn btn-success" style="font-size: 18px; padding: 15px 40px;">
+                        ✅ DAR APROBACIÓN FINAL Y PUBLICAR EN LINKEDIN
+                    </button>
+                </div>
+            </div>
+            
+            <div style="text-align: center; padding: 40px; color: rgba(255,255,255,0.8);">
+                <p>🤖 B2B Social Selling Agent - Automatización inteligente para profesionales</p>
+                <p id="last-update" style="font-size: 12px;">Última actualización: <span id="timestamp">Cargando...</span></p>
+            </div>
+        
+        <!-- JavaScript para funcionalidad interactiva -->
+        <script src="b2b_agent.js"></script>
+        <script>
+            // Actualizar timestamp inicial
+            document.addEventListener('DOMContentLoaded', function() {
+                document.getElementById('timestamp').textContent = new Date().toLocaleString();
+            });
+        </script>
+        </body>
+        </html>
+        

@@ -1,0 +1,6 @@
+# Optional heavy dependencies (install only if needed)
+scikit-learn>=1.4.0
+faiss-cpu>=1.8.0
+sentence-transformers>=2.7.0
+# guardrails-ai pulls lxml: pinned alternative could be used when Py3.13 wheels available
+# guardrails-ai>=0.5.0

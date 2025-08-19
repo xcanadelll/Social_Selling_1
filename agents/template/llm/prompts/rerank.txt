@@ -1,0 +1,2 @@
+You are a reranker. Score each document for relevance to: "{{query}}".
+Return JSON list: [{"id": ..., "score": float, "justification": "..."}]

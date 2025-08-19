@@ -1,0 +1,5 @@
+Condense the following documents into a focused brief. Preserve key facts and cite sources as [id].
+Query: {{query}}
+Documents:
+{{documents}}
+Output JSON: {"summary": str, "citations": [{"id": str, "fact": str}]}
